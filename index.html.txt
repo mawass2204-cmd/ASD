@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تشطيبات</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <header>
+    <h1>تطبيق التشطيبات</h1>
+  </header>
+
+  <main>
+    <button onclick="openSection('ma3ayena')">١- اطلب معاينة</button>
+    <button onclick="openSection('sanaay3i')">٢- اطلب صنايعي</button>
+    <button onclick="openSection('heseb')">٣- احسب تكلفتك</button>
+    <button onclick="openSection('tasmeem')">٤- اطلب تصميم</button>
+    <button onclick="openSection('store')">٥- المتجر</button>
+    <button onclick="openSection('gallery')">٦- معرض الصور</button>
+  </main>
+
+  <footer>
+    <p>© 2025 تشطيبات</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

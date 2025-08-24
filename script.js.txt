@@ -1,0 +1,10 @@
+function openSection(section) {
+  alert("تم فتح القسم: " + section);
+}
+
+// تسجيل الـ Service Worker
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js")
+    .then(() => console.log("Service Worker مسجل ✅"))
+    .catch(err => console.log("خطأ:", err));
+}
